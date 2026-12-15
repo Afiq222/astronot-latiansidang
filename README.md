@@ -1,5 +1,7 @@
 # astronot-latiansidang 🚀🎤
 
+> 📦 Bagian dari kumpulan [**astronot**](https://github.com/Afiq222/astronot): 5 skill Claude Code buat pejuang skripsi, TA, dan tesis.
+
 Skill [Claude Code](https://docs.claude.com/en/docs/claude-code) buat **latian sidang skripsi/TA/tesis bareng Claude yang berperan jadi dosen penguji**. Tujuannya bukan bikin panik, tapi nemuin bagian yang bakal ditanya dan jawaban yang masih goyang, *sebelum* sidang beneran.
 
 ## Buat apa?
@@ -79,6 +81,8 @@ Beberapa alat coding berbasis AI selain Claude Code sudah mulai mendukung format
 ---
 
 ## 🚀 Seri astronot
+
+Semua skill ada di satu tempat: [**github.com/Afiq222/astronot**](https://github.com/Afiq222/astronot).
 
 | Skill | Buat apa |
 |---|---|
